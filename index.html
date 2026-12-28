@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Rohit Mishra | Software Developer | Python & Full Stack</title>
+<title>Rohit Mishra | Computer Science Student & Developer</title>
 
 <meta name="description" content="Rohit Mishra — Software Developer, Python Developer, Backend Developer and Full Stack Developer. Building software, web applications and AI-powered products.">
 
 <meta name="keywords" content="Rohit Mishra, Software Developer, Software Engineer, Python Developer, Backend Developer, Full Stack Developer, Django Developer, Web Developer, REST API, JavaScript, SQL">
 
 <meta name="author" content="Rohit Mishra">
-<meta name="theme-color" content="#171914">
+<meta name="theme-color" content="#111827">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,15 +20,15 @@
 
 <style>
 :root {
-    --bg: #171914;
-    --bg-soft: #20221b;
-    --surface: #282a22;
-    --surface-light: #303329;
-    --cream: #eee9dc;
-    --muted: #aaa99a;
-    --copper: #c58c60;
-    --olive: #85866a;
-    --green: #a4b58a;
+    --bg: #101827;
+    --bg-soft: #162235;
+    --surface: #1d2b40;
+    --surface-light: #263750;
+    --cream: #f2f4f7;
+    --muted: #aab6c7;
+    --copper: #e59a55;
+    --olive: #8294ad;
+    --green: #9fc5a8;
     --line: rgba(238,233,220,.13);
     --serif: "Playfair Display", serif;
     --sans: "Manrope", sans-serif;
@@ -73,7 +73,7 @@ a {
     position: fixed;
     inset: 0;
     z-index: 9999;
-    background: #171914;
+    background: #101827;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -165,7 +165,7 @@ a {
 }
 
 .nav.scrolled {
-    background: rgba(23,25,20,.88);
+    background: rgba(16,24,39,.90);
     backdrop-filter: blur(18px);
     border-color: var(--line);
     padding-top: 14px;
@@ -446,7 +446,7 @@ a {
 
 .editor {
     border: 1px solid var(--line);
-    background: #141610;
+    background: #0c1421;
     border-radius: 8px;
     overflow: hidden;
     max-width: 950px;
@@ -455,7 +455,7 @@ a {
 
 .editor-bar {
     height: 43px;
-    background: #282a22;
+    background: #1d2b40;
     display: flex;
     align-items: center;
     padding: 0 17px;
@@ -917,7 +917,7 @@ section:not(.hero):not(.editor-section) {
 /* CONTACT */
 
 .contact {
-    background: #20221b;
+    background: #162235;
     position: relative;
     overflow: hidden;
 }
@@ -984,7 +984,7 @@ section:not(.hero):not(.editor-section) {
 /* FOOTER */
 
 footer {
-    background: #11130f;
+    background: #0b1220;
     color: var(--cream);
     padding: 30px 8%;
     display: flex;
@@ -1177,6 +1177,62 @@ footer p {
         transform: none;
     }
 }
+
+/* ROHIT PORTFOLIO — REFINED NAVY / WARM AMBER THEME */
+.hero { min-height: 100svh; padding-right: 7%; }
+.hero-content { width: 57%; }
+.hero h1 { font-size: clamp(58px, 7.4vw, 106px); }
+.hero-grid { opacity: .55; background-size: 76px 76px; }
+.hero-portrait { position:absolute; z-index:3; right:8%; top:16%; width:min(33vw,405px); max-width:405px; }
+/* Let the original photograph feel natural: no card, frame or artificial crop. */
+.portrait-frame { position:relative; overflow:visible; height:auto; min-height:0; border:0; background:transparent; box-shadow:none; }
+.portrait-frame::after { content:none; }
+.portrait-frame img { width:100%; height:auto; display:block; object-fit:contain; object-position:center; border:0; border-radius:2px; box-shadow:0 24px 65px rgba(0,0,0,.22); transition:transform 1.1s cubic-bezier(.2,.7,.2,1); }
+.hero-portrait:hover .portrait-frame img { transform:translateY(-4px); }
+.portrait-caption { display:flex; justify-content:space-between; gap:15px; padding-top:13px; color:var(--muted); font:9px var(--mono); letter-spacing:1.5px; }
+.nav-resume { padding:11px 15px; border:1px solid var(--line); border-radius:4px; color:var(--cream) !important; }
+.nav-resume:hover { border-color:var(--copper); color:var(--copper) !important; }
+.nav-contact { background:var(--copper); color:#101827 !important; border:1px solid var(--copper); padding:12px 18px; border-radius:4px; font-weight:700; }
+.nav-contact:hover { background:var(--cream); border-color:var(--cream); color:#101827 !important; }
+.hero-note { letter-spacing:1.5px; }
+.about-image { background:#1d2b40; }
+.about-image img { width:220px; height:260px; border-radius:4px; object-fit:cover; object-position:center 28%; border:5px solid rgba(242,244,247,.10); }
+.project-visual { background:#263750; }
+.project-visual.olive { background:#35465b; }
+.project-visual.copper { background:#79583f; }
+.project-card { border-radius:5px; }
+.skill-card, .role-item, .project-card, .editor { border-radius:5px; }
+.btn { border-radius:4px; }
+.btn-dark { background:var(--copper); color:#101827; }
+.nav-contact { border-radius:4px; }
+.reveal { transform:translateY(24px); transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1); }
+.hero-content > * { animation:riseIn .75s both; }
+.hero-content .eyebrow { animation-delay:.08s; }
+.hero-content h1 { animation-delay:.16s; }
+.hero-content .hero-role { animation-delay:.24s; }
+.hero-content .hero-description { animation-delay:.32s; }
+.hero-content .role-list { animation-delay:.40s; }
+.hero-content .hero-actions { animation-delay:.48s; }
+.hero-portrait { animation:portraitIn 1s .25s both; }
+@keyframes riseIn { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:translateY(0); } }
+@keyframes portraitIn { from { opacity:0; transform:translateY(24px) scale(.985); } to { opacity:1; transform:translateY(0) scale(1); } }
+@media(max-width:950px) {
+ .hero-content { width:58%; }
+ .hero-portrait { right:5%; width:34vw; }
+ .portrait-frame { min-height:0; height:auto; }
+}
+@media(max-width:700px) {
+ .hero { min-height:auto; padding:125px 7% 85px; display:flex; flex-direction:column; align-items:stretch; }
+ .hero-content { width:100%; }
+ .hero h1 { font-size:clamp(54px,15vw,82px); }
+ .hero-portrait { position:relative; top:auto; right:auto; width:min(100%,390px); margin:48px auto 0; }
+ .portrait-frame { height:auto; min-height:0; }
+ .hero-note { bottom:24px; }
+ .scene-wrap { display:none; }
+ .about-image img { width:190px; height:225px; }
+}
+@media(prefers-reduced-motion:reduce) { .hero-content > *, .hero-portrait { animation:none !important; } }
+
 </style>
 </head>
 
@@ -1208,6 +1264,7 @@ footer p {
         <a href="#journey">Journey</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="https://drive.google.com/file/d/1KUZU3h6sMFDlo47v8QpJAnF06e3Wpofr/view" target="_blank" rel="noopener noreferrer" class="nav-resume">Resume ↗</a>
         <a href="#contact" class="nav-contact">Let's Talk ↗</a>
     </div>
 
@@ -1224,7 +1281,7 @@ footer p {
     <div class="hero-content">
 
         <div class="eyebrow">
-            SOFTWARE DEVELOPER / INDEPENDENT BUILDER
+            COMPUTER SCIENCE STUDENT / DEVELOPER
         </div>
 
         <h1>
@@ -1233,17 +1290,15 @@ footer p {
         </h1>
 
         <div class="hero-role">
-            Software Developer.
+            Python &amp; Backend Developer.
         </div>
 
         <p class="hero-description">
-            I build software, web applications and backend systems
-            with a focus on practical problem-solving, thoughtful
-            engineering and meaningful digital experiences.
+            I build practical web applications and backend systems with Python and Django. I enjoy solving real problems, designing useful features and turning ideas into working software.
         </p>
 
         <div class="role-list">
-            <span>Software Engineer</span>
+            <span>Backend Developer</span>
             <span>Python Developer</span>
             <span>Backend Developer</span>
             <span>Full Stack Developer</span>
@@ -1259,17 +1314,19 @@ footer p {
             <a href="#contact" class="btn btn-outline">
                 Let's Connect
             </a>
+
+            <a href="https://drive.google.com/file/d/1KUZU3h6sMFDlo47v8QpJAnF06e3Wpofr/view" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                View Resume ↗
+            </a>
         </div>
 
     </div>
 
-    <div class="scene-wrap">
-        <canvas id="scene"></canvas>
-
-        <div class="scene-label">
-            DIGITAL SPACE / 001
-            <span>SCROLL TO EXPLORE ↓</span>
+    <div class="hero-portrait" aria-label="Portrait of Rohit Mishra">
+        <div class="portrait-frame">
+            <img src="assets/rohit-profile.webp" alt="Rohit Mishra sitting outdoors" fetchpriority="high">
         </div>
+        <div class="portrait-caption"><span>01 — PROFILE</span><span>NOIDA, INDIA</span></div>
     </div>
 
     <div class="hero-note">
@@ -1351,7 +1408,7 @@ developer = SoftwareDeveloper()</div>
         <div class="about-image reveal">
 
             <img
-                src="https://avatars.githubusercontent.com/u/269743671?s=400&v=4"
+                src="assets/rohit-headshot.webp"
                 alt="Rohit Mishra profile picture"
             >
 
@@ -1488,7 +1545,7 @@ developer = SoftwareDeveloper()</div>
                 <h3>Building Applications</h3>
                 <p>
                     Started developing larger projects such as
-                    HireGenie and Bharosa AI, combining backend
+                    InternSafe, HireGenie and ACCESSBRIDGE, combining backend
                     development, application logic and product thinking.
                 </p>
             </div>
@@ -1742,90 +1799,6 @@ developer = SoftwareDeveloper()</div>
 
         </article>
 
-        <!-- BHAROSA AI -->
-
-        <article class="project-card reveal">
-
-            <div class="project-visual olive">
-                <div class="project-symbol">B.</div>
-            </div>
-
-            <div class="project-content">
-
-                <div class="project-type">FEATURED PROJECT / 03</div>
-
-                <h3>Bharosa AI</h3>
-
-                <p>
-                    An independent AI-focused web project.
-                    Built as part of my exploration of practical
-                    applications, software development and
-                    technology-driven user experiences.
-                </p>
-
-                <div class="project-tags">
-                    <span>Web Development</span>
-                    <span>AI Project</span>
-                    <span>Application Development</span>
-                </div>
-
-                <div class="project-links">
-
-                    <a href="https://bharosa-ai.onrender.com/"
-                       target="_blank" rel="noopener noreferrer">
-                        LIVE PROJECT ↗
-                    </a>
-
-                    <a href="https://github.com/rohitmishra-devops"
-                       target="_blank" rel="noopener noreferrer">
-                        GITHUB PROFILE ↗
-                    </a>
-
-                </div>
-
-            </div>
-
-        </article>
-
-        <!-- AI CAREER ASSISTANT -->
-
-        <article class="project-card reveal">
-
-            <div class="project-visual copper">
-                <div class="project-symbol">AI.</div>
-            </div>
-
-            <div class="project-content">
-
-                <div class="project-type">DEVELOPMENT PROJECT / 04</div>
-
-                <h3>AI Career Assistant</h3>
-
-                <p>
-                    A project exploring how AI-driven applications
-                    can support career-related workflows and
-                    provide a more interactive digital experience.
-                </p>
-
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>AI</span>
-                    <span>Web Development</span>
-                </div>
-
-                <div class="project-links">
-
-                    <a href="https://github.com/rohitmishra-devops"
-                       target="_blank" rel="noopener noreferrer">
-                        EXPLORE ON GITHUB ↗
-                    </a>
-
-                </div>
-
-            </div>
-
-        </article>
-
         <!-- ACCESSBRIDGE -->
 
         <article class="project-card reveal">
@@ -1836,7 +1809,7 @@ developer = SoftwareDeveloper()</div>
 
             <div class="project-content">
 
-                <div class="project-type">ACCESSIBILITY PROJECT / 05</div>
+                <div class="project-type">ACCESSIBILITY PROJECT / 03</div>
 
                 <h3>ACCESSBRIDGE</h3>
 
@@ -1933,7 +1906,7 @@ developer = SoftwareDeveloper()</div>
         ROHIT MISHRA<span>.</span>
     </div>
 
-    <p>SOFTWARE DEVELOPER / BUILT WITH CURIOSITY</p>
+    <p>COMPUTER SCIENCE STUDENT / BUILT WITH CURIOSITY</p>
 
     <p>© <span id="year"></span> ALL RIGHTS RESERVED.</p>
 
@@ -1951,356 +1924,7 @@ developer = SoftwareDeveloper()</div>
     ↗
 </a>
 
-<!-- THREE JS CINEMATIC ENVIRONMENT -->
 
-<script type="module">
-
-import * as THREE from
-"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
-
-const canvas = document.querySelector("#scene");
-
-const scene = new THREE.Scene();
-
-scene.fog = new THREE.FogExp2(0x171914, 0.045);
-
-const camera = new THREE.PerspectiveCamera(
-    45,
-    canvas.clientWidth / canvas.clientHeight,
-    0.1,
-    100
-);
-
-camera.position.set(0, 1.3, 8);
-
-const renderer = new THREE.WebGLRenderer({
-    canvas,
-    alpha: true,
-    antialias: true
-});
-
-renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-
-renderer.setSize(canvas.clientWidth, canvas.clientHeight);
-
-renderer.shadowMap.enabled = true;
-renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-
-/* LIGHTING */
-
-scene.add(new THREE.AmbientLight(0xe6dfc8, 1.5));
-
-const mainLight = new THREE.DirectionalLight(0xffdfbd, 3);
-
-mainLight.position.set(4, 6, 5);
-mainLight.castShadow = true;
-
-scene.add(mainLight);
-
-const oliveLight = new THREE.PointLight(0x85866a, 28, 15);
-
-oliveLight.position.set(-4, 2, -2);
-
-scene.add(oliveLight);
-
-const copperLight = new THREE.PointLight(0xc58c60, 20, 12);
-
-copperLight.position.set(4, -1, 2);
-
-scene.add(copperLight);
-
-/* CENTRAL STRUCTURE */
-
-const centralGroup = new THREE.Group();
-
-scene.add(centralGroup);
-
-const coreGeometry = new THREE.IcosahedronGeometry(1.05, 2);
-
-const coreMaterial = new THREE.MeshStandardMaterial({
-    color: 0x85866a,
-    roughness: 0.35,
-    metalness: 0.45,
-    flatShading: true
-});
-
-const core = new THREE.Mesh(coreGeometry, coreMaterial);
-
-core.castShadow = true;
-
-centralGroup.add(core);
-
-/* INNER CORE */
-
-const innerGeometry = new THREE.IcosahedronGeometry(0.55, 1);
-
-const innerMaterial = new THREE.MeshStandardMaterial({
-    color: 0xc58c60,
-    roughness: 0.25,
-    metalness: 0.65,
-    wireframe: true
-});
-
-const innerCore = new THREE.Mesh(innerGeometry, innerMaterial);
-
-centralGroup.add(innerCore);
-
-/* ORBITAL RINGS */
-
-const ringMaterial = new THREE.MeshStandardMaterial({
-    color: 0xc58c60,
-    roughness: 0.3,
-    metalness: 0.7
-});
-
-const rings = [];
-
-for (let i = 0; i < 4; i++) {
-
-    const geometry = new THREE.TorusGeometry(
-        1.65 + i * 0.2,
-        0.009,
-        8,
-        160
-    );
-
-    const ring = new THREE.Mesh(geometry, ringMaterial);
-
-    ring.rotation.x = Math.PI / 2 + i * 0.35;
-    ring.rotation.y = i * 0.6;
-
-    centralGroup.add(ring);
-
-    rings.push(ring);
-
-}
-
-/* FLOATING OBJECTS */
-
-const floatingObjects = [];
-
-const objectGeometry = new THREE.BoxGeometry(.22, .22, .22);
-
-const objectMaterial = new THREE.MeshStandardMaterial({
-    color: 0xc58c60,
-    roughness: .3,
-    metalness: .5
-});
-
-for (let i = 0; i < 14; i++) {
-
-    const mesh = new THREE.Mesh(objectGeometry, objectMaterial);
-
-    const angle = (i / 14) * Math.PI * 2;
-    const radius = 2.5 + Math.random() * 1.2;
-
-    mesh.position.set(
-        Math.cos(angle) * radius,
-        Math.sin(angle * 1.8) * 1.7,
-        Math.sin(angle) * radius
-    );
-
-    mesh.rotation.set(
-        Math.random() * Math.PI,
-        Math.random() * Math.PI,
-        Math.random() * Math.PI
-    );
-
-    centralGroup.add(mesh);
-
-    floatingObjects.push(mesh);
-
-}
-
-/* PARTICLES */
-
-const particleCount = 700;
-
-const particlePositions = new Float32Array(particleCount * 3);
-
-for (let i = 0; i < particleCount; i++) {
-
-    particlePositions[i * 3] =
-        (Math.random() - .5) * 16;
-
-    particlePositions[i * 3 + 1] =
-        (Math.random() - .5) * 12;
-
-    particlePositions[i * 3 + 2] =
-        (Math.random() - .5) * 12;
-
-}
-
-const particleGeometry = new THREE.BufferGeometry();
-
-particleGeometry.setAttribute(
-    "position",
-    new THREE.BufferAttribute(particlePositions, 3)
-);
-
-const particleMaterial = new THREE.PointsMaterial({
-    color: 0xa5a58a,
-    size: .025,
-    transparent: true,
-    opacity: .65
-});
-
-const particles = new THREE.Points(
-    particleGeometry,
-    particleMaterial
-);
-
-scene.add(particles);
-
-/* FLOOR GRID */
-
-const grid = new THREE.GridHelper(
-    30,
-    35,
-    0x85866a,
-    0x45473b
-);
-
-grid.position.y = -2.8;
-grid.material.transparent = true;
-grid.material.opacity = .2;
-
-scene.add(grid);
-
-/* DISTANT ARCHITECTURE */
-
-const architecture = new THREE.Group();
-
-scene.add(architecture);
-
-for (let i = 0; i < 9; i++) {
-
-    const height = 1 + Math.random() * 3;
-
-    const geometry = new THREE.BoxGeometry(.12, height, .12);
-
-    const material = new THREE.MeshStandardMaterial({
-        color: 0x85866a,
-        roughness: .8,
-        transparent: true,
-        opacity: .35
-    });
-
-    const building = new THREE.Mesh(geometry, material);
-
-    building.position.set(
-        -5 + i * 1.2,
-        -2.8 + height / 2,
-        -3 - Math.random() * 3
-    );
-
-    architecture.add(building);
-
-}
-
-/* MOUSE MOVEMENT */
-
-let mouseX = 0;
-let mouseY = 0;
-
-let targetX = 0;
-let targetY = 0;
-
-window.addEventListener("mousemove", event => {
-
-    mouseX = (event.clientX / window.innerWidth - .5) * 2;
-
-    mouseY = (event.clientY / window.innerHeight - .5) * 2;
-
-});
-
-/* SCROLL CAMERA */
-
-let scrollProgress = 0;
-
-window.addEventListener("scroll", () => {
-
-    const maxScroll =
-        document.documentElement.scrollHeight - window.innerHeight;
-
-    scrollProgress = maxScroll > 0
-        ? window.scrollY / maxScroll
-        : 0;
-
-});
-
-/* ANIMATION */
-
-const clock = new THREE.Clock();
-
-function animate() {
-
-    requestAnimationFrame(animate);
-
-    const time = clock.getElapsedTime();
-
-    targetX += (mouseX - targetX) * .025;
-    targetY += (mouseY - targetY) * .025;
-
-    centralGroup.rotation.y = time * .12 + targetX * .3;
-
-    centralGroup.rotation.x =
-        Math.sin(time * .25) * .08 + targetY * .15;
-
-    core.rotation.y = time * .15;
-
-    innerCore.rotation.x = time * .3;
-    innerCore.rotation.y = -time * .25;
-
-    rings.forEach((ring, index) => {
-
-        ring.rotation.z = time * (.08 + index * .025);
-
-    });
-
-    floatingObjects.forEach((object, index) => {
-
-        object.rotation.x += .003;
-        object.rotation.y += .005;
-
-        object.position.y += Math.sin(time + index) * .0015;
-
-    });
-
-    particles.rotation.y = time * .008;
-
-    camera.position.x +=
-        (targetX * .35 - camera.position.x) * .02;
-
-    camera.position.y +=
-        (1.3 - targetY * .25 - camera.position.y) * .02;
-
-    camera.position.z = 8 - scrollProgress * 1.8;
-
-    camera.lookAt(0, 0, 0);
-
-    renderer.render(scene, camera);
-
-}
-
-animate();
-
-/* RESIZE */
-
-window.addEventListener("resize", () => {
-
-    const width = canvas.clientWidth;
-    const height = canvas.clientHeight;
-
-    camera.aspect = width / height;
-
-    camera.updateProjectionMatrix();
-
-    renderer.setSize(width, height);
-
-});
-
-</script>
 
 <!-- INTERACTIONS -->
 
@@ -2316,7 +1940,7 @@ window.addEventListener("load", () => {
 
         document.body.classList.remove("loading");
 
-    }, 2400);
+    }, 900);
 
 });
 
